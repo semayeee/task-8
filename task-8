@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+void reqemlerinCemi10() {
+    for (int eded = 100; eded <= 999; ++eded) {
+        int yuzler = eded / 100; 
+        int onlar = (eded / 10) % 10; 
+        int birler = eded % 10;  
+
+        int cem = yuzler + onlar + birler;      
+        if (cem == 10) {
+            cout << eded << " ";
+        }
+    }
+    cout << endl;
+}
+
+int main() {
+    cout << "Reqemlerinin cemi 10 olan 3 reqemli ededler: ";
+    reqemlerinCemi10();
+
+    return 0;
+}
